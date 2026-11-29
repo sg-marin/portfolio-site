@@ -170,13 +170,13 @@ export const arrayWorkDetail = [
     url: "https://sg-marin.github.io/burger-shop-recurrent-site/",
     contents: [
       {
-        label: "PC",
+        label: "PC版",
         type: "pc",
         src: "./img/work/web/burger_shop_recurrent/pc_burger_shop_recurrent.webp",
         alt: "PC版ハンバーガー「BURGER-SHOP RECURRENT」のLP",
       },
       {
-        label: "SP",
+        label: "SP版",
         type: "sp",
         src: "./img/work/web/burger_shop_recurrent/sp_burger_shop_recurrent.webp",
         alt: "SP版ハンバーガー「BURGER-SHOP RECURRENT」のLP",
@@ -244,7 +244,7 @@ export const arrayWorkDetail = [
     url: "https://sg-marin.github.io/guilty-cotton-site/",
     contents: [
       {
-        label: "PC",
+        label: "PC版",
         type: "pc",
         src: "./img/work/web/guilty_cotton/pc_guilty_cotton.webp",
         alt: "PC版アイス「guilty-cotton」のLP",
@@ -290,13 +290,13 @@ export const arrayWorkDetail = [
     url: "",
     contents: [
       {
-        label: "PC",
+        label: "PC版",
         type: "pc",
         src: "./img/work/web/english_school/pc_english_school.webp",
         alt: "PC版子供英会話塾「キッズイングリッシュ リカレント」のLP",
       },
       {
-        label: "SP",
+        label: "SP版",
         type: "sp",
         src: "./img/work/web/english_school/sp_english_school.webp",
         alt: "SP版子供英会話塾「キッズイングリッシュ リカレント」のLP",
@@ -322,16 +322,16 @@ export const arrayWorkDetail = [
     id: 1013,
     title: "お茶の製造販売店「深癒露（しんゆろ）」",
     link: "./img/work/web/shinyuro/mv_shinyuro.webp",
-    url: "",
+    url: "https://sg-marin.github.io/shinyuro/",
     contents: [
       {
-        label: "PC",
+        label: "PC版",
         type: "pc",
         src: "./img/work/web/shinyuro/pc_shinyuro.webp",
         alt: "PC版お茶の製造販売店「深癒露（しんゆろ）」のLP",
       },
       {
-        label: "SP",
+        label: "SP版",
         type: "sp",
         src: "./img/work/web/shinyuro/sp_shinyuro.webp",
         alt: "SP版お茶の製造販売店「深癒露（しんゆろ）」のLP",
